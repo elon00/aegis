@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms aegis_reentrancy_blocked
+#print axioms aegis_underpaid_rejected
+#print axioms aegis_zero_owner_rejected
+#print axioms aegis_mint_preserves_cap
+#print axioms aegis_mint_conserves_supply_diff
+end LeanVerify
